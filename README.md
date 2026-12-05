@@ -22,9 +22,9 @@
 ### [Cogit Lucid](https://github.com/SunshineMahiru/cogit-lucid-workbench)
 *ArkTS · ArkUI · AGPL-3.0*
 
-A HarmonyOS application for recording, reviewing, and calibrating judgments. A prediction freezes its confidence, reason, and settlement date on save, so the later review tests the original call instead of a rewritten one. Records sit in an encrypted twelve-table database, and the review agent reads them only after the user enables it.
+A HarmonyOS application for recording, reviewing, and calibrating judgments. A prediction freezes its confidence, reason, and settlement date on save, so the later review tests the original call instead of a rewritten one. Records sit in an encrypted database of fifty-three tables, and the review agent reads them only after the user enables it.
 
-**34 pages · 33 components · 27,399 lines · 453 commits · 7 device test cases**
+**53 pages · 76 components · 88,918 lines · 1,051 commits · 140 device test cases**
 
 ### [mirror-dialogue](https://github.com/SunshineMahiru/mirror-dialogue)
 *Python · Jinja2 · MIT*
@@ -38,15 +38,15 @@ An analysis pipeline that reads a diary or essay collection as a dialogue betwee
 
 A software engineering practicum built as a working system: a 2.5D greenhouse heatmap driven by live temperature, a scheduled Spring AI report pushed to online users over WebSocket, and supply-chain records with logical deletes and traceable purchase history.
 
-**121 Java files · 29 Vue components · ~12,500 lines · 14 controllers · 16 mappers · 28,000 time-series records**
+**121 Java files · 29 Vue components · ~12,500 lines · 14 controllers · 16 mappers · 14-table MySQL schema**
 
 ## Other Projects
 
 | Project | What it does | Built with |
 |---|---|---|
 | [logisim-ita-lab](https://github.com/SunshineMahiru/logisim-ita-lab) | Text-first workflow for a circuit lab platform: parse a `.circ` template, generate a candidate, verify it along one of four routes. Port coordinates were measured from Logisim-ITA 2.16.2.0 rather than assumed. | Python, Java |
-| [deepseek-ucs-adapter](https://github.com/SunshineMahiru/deepseek-ucs-adapter) | Rewrites DeepSeek export fragments into the format a reference parser reads, with deterministic UUIDs; 24 unit tests run in CI. | Python, GitHub Actions |
-| [userscript-download-lab](https://github.com/SunshineMahiru/userscript-download-lab) | Adapter-driven download engine with a fixture site; 83 assertions across nine test files, plus six written experiments. | JavaScript, Node.js |
+| [deepseek-ucs-adapter](https://github.com/SunshineMahiru/deepseek-ucs-adapter) | Rewrites DeepSeek export fragments into the format a reference parser reads, with deterministic UUIDs; 40 unit tests run in CI on Python 3.10, 3.12 and 3.13. | Python, GitHub Actions |
+| [userscript-download-lab](https://github.com/SunshineMahiru/userscript-download-lab) | Adapter-driven download engine with a fixture site; 86 assertions across nine test files, plus six written experiments. | JavaScript, Node.js |
 | [transportconsult-master](https://github.com/SunshineMahiru/transportconsult-master) | Dijkstra routing over an editable train and flight network, with fare and travel-time objectives. | C++ |
 
 ## Skills
